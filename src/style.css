@@ -77,6 +77,7 @@ main {
 
 #current-day {
   font-weight: 700;
+  color: #234f3d;
 }
 
 .current-temperature {
@@ -85,14 +86,12 @@ main {
 }
 
 .current-temperature-icon {
-  width: 88px;
-  height: 88px;
-  margin-right: 10px;
+  width: 110px;
+  height: 110px;
 }
 
 .current-temperature-value {
-  font-size: 80px;
-  font-weight: bold;
+  font-size: 96px;
 }
 
 .current-temperature-unit {
@@ -110,13 +109,14 @@ main {
 }
 
 .weather-forecast-day {
-  text-align: center;
+  background: rgba(35, 79, 61, 0.04);
+  border-radius: 12px;
+  padding: 10px;
 }
 
 .weather-forecast-date {
-  color: rgba(39, 33, 66, 0.4);
-  font-size: 16px;
-  margin-bottom: 10px;
+  color: rgba(39, 33, 66, 0.7);
+  font-weight: 600;
 }
 
 .weather-forecast-icon {
