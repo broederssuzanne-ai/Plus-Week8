@@ -101,6 +101,39 @@ main {
   top: -28px;
 }
 
+/* Forecast */
+
+.weather-forecast {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+}
+
+.weather-forecast-day {
+  text-align: center;
+}
+
+.weather-forecast-date {
+  color: rgba(39, 33, 66, 0.4);
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.weather-forecast-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.weather-forecast-temperatures {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #234f3d;
+}
+
+.weather-forecast-temperatures strong {
+  font-weight: 700;
+}
+
 footer {
   border-top: 1px solid #f9f7fe;
   text-align: center;
